@@ -1,0 +1,19 @@
+{
+  "name": "capq-cli",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Local caption job queue for image folders",
+  "author": "Moritz W.",
+  "license": "MIT",
+  "bin": {
+    "capq": "src/cli.ts"
+  },
+  "scripts": {
+    "check": "node --experimental-strip-types --check src/store.ts && node --experimental-strip-types --check src/cli.ts",
+    "test": "node --experimental-strip-types --test tests/*.test.ts"
+  },
+  "engines": {
+    "node": ">=22.6"
+  }
+}
